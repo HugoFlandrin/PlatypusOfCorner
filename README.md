@@ -40,6 +40,8 @@ Le temps est limité — et s'il vient à manquer, le rêve s'efface.
 3. Lancez `PlatypusOfCorner.exe`.
 4. Explorez le monde du rêve !
 
+Et pour plus de simplicité, le jeu est aussi disponible sur navigateur via le lien suivant : [lien web](https://hugoflandrin.github.io/PlatypusOfCornerWeb/)
+
 ## 🛠️ **Technologies utilisées**
 
 * **Moteur** : Unity
